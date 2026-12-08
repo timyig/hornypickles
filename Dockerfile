@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-FROM node:26.13.1-bookworm-slim AS dependencies
+FROM node:26.14.0-bookworm-slim AS dependencies
 WORKDIR /app
 ENV ASTRO_TELEMETRY_DISABLED=1
 COPY package.json package-lock.json ./
